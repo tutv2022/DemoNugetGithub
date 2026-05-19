@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <!-- NuGet package metadata -->
+    <PackageId>DemoNuget.Library</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>DemoNuget</Authors>
+    <Description>A sample library demonstrating NuGet pack and consume.</Description>
+    <PackageTags>demo;nuget;sample</PackageTags>
+  </PropertyGroup>
+
+</Project>

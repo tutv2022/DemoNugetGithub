@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DemoNuget.App/DemoNuget.App.csproj" />
+    <Project Path="src/DemoNuget.Library/DemoNuget.Library.csproj" />
+  </Folder>
+</Solution>
